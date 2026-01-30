@@ -1,5 +1,5 @@
 # 💫 About Me:
-Hi there! 👋<br>I'm a freelance web dev who loves building fun and functional web stuff! 🚀<br><br>✨ Ngapain aja sih?<br>Ngerjain projek website sedang atau kecil-kecilan 💻<br><br>Bantuin UMKM sampe startup buat tampil online 🌐<br><br>Suka eksplor teknologi baru (diluar webdev wkwk)<br><br>📬 Contact<br>Ping me via email: hanaryaeddins@gmail.com<br>Atau cek sosmed lain di bio 😁<br><br>Mau ngobrol soal web, project, atau sekadar ngopi virtual? Feel free to DM! ✉️☕<br>Let's build something awesome together! 🤝
+Hi there! 👋<br>I'm a freelance web dev who loves building fun and functional web stuff! 🚀<br><br>✨ Ngapain aja sih?<br>Ngerjain projek website sedang atau kecil-kecilan 💻<br><br>Bantuin UMKM sampe startup buat tampil online 🌐<br><br>Suka eksplor teknologi baru (diluar webdev wkwk)<br><br>Mau ngobrol soal web, project, atau sekadar ngopi virtual? Feel free to DM! ✉️☕<br>Let's build something awesome together! 🤝
 
 
 ## 🌐 Socials:
